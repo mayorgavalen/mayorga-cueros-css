@@ -38,6 +38,8 @@
     + 'body{color:' + T.cuero + '!important}'
     + 'body h1,body h2,body h3,body h4,body h5,body h6,.h1,.h2,.h3,.h4,.h5,.h6{font-family:' + F + '!important;color:' + T.cuero + '!important;text-transform:none!important;letter-spacing:-.02em!important}'
     + 'body a{color:' + T.cuero + '}'
+    /* stock bajo: fueguito delante del aviso del tema ("¡Solo quedan N en stock!" / "¡Última unidad!") */
+    + '.product-stock-alert::before,.product-item-stock-notice::before{content:"\\1F525\\00A0"}'
     + 'section,.section-home,.container,.container-fluid,main,#main,.page-content{background-color:transparent!important}'
     + ':focus-visible{outline:2px solid ' + T.suela + '!important;outline-offset:2px}'
     + '.mz-oculto{display:none!important}'
